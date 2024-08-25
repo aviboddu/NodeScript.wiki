@@ -1,9 +1,3 @@
-# NodeScript Wiki
-Welcome to the NodeScript wiki! This wiki includes:
-- [Language Documentation](./Language%20Documentation/LanguageDocumentation.md)
-- Development Documentation (In Progress)
-- Game Roadmap Documentation (In Progress)
-
 ## Language Documentation
 This section will provide a detailed manual on all language features, along with example code and a usage guide for the package. Start [Here](./Language%20Documentation/LanguageDocumentation.md)
 
