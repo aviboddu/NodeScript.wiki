@@ -1,4 +1,3 @@
-# Usage Guide
 The NodeScript package's API is accessed through the `Script` object. Each `Script` instance represents a single program.
 
 ## Construction
