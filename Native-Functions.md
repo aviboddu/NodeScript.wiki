@@ -1,4 +1,3 @@
-# Native Functions
 The following native functions are available.
 - `length(obj)`: returns the length of a string or string array.
 - `split(str, delim)`: splits `str` by `delim`, returning a string array.
