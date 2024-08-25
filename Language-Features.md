@@ -1,4 +1,3 @@
-# NodeScript Features
 ## Nodes
 - Input nodes will continuously attempt to send the next line. It has only one output.
 - Regular nodes can take in one string at a time, process it and send it to a set number of outputs. Each node can store a single string in `mem`. `mem` is the only variable which will persist between executions.
