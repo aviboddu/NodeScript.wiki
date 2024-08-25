@@ -1,4 +1,3 @@
-# Example Code
 For all provided examples, assume the code is in a RegularNode which is connected in the following form: `InputNode -> RegularNode -> OutputNode`. Additional examples can be found in NodeScript's tests.
 
 ## Minimal Example
