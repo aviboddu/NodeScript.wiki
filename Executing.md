@@ -1,0 +1,1 @@
+Our RegularNode interprets the bytecode and executes it. Execution is fairly simple. A switch statement will execute different instructions based on the OpCode. Most instructions simply push and pop values from a stack, which allows us to use the results of previous instructions.
