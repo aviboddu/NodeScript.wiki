@@ -8,9 +8,9 @@ The NodeScript folder contains all required code for the library. NodeScript is 
 6. [Execution](./Executing): The node actually executes the code, using a stack and hash table for storage during the execution.
 
 ## Native Functions
-Native Functions are all defined with a particular delegate in [NativeFuncs.cs](../NativeFuncs/NativeFunc.cs). So long as the function signature is correct, all one has to do is create a new static method in the NativeFuncs class and it will be added to the language.
+Native Functions are all defined with a particular delegate in [NativeFuncs.cs](https://github.com/aviboddu/NodeScript/blob/master/NodeScript/NativeFuncs/NativeFunc.cs). So long as the function signature is correct, all one has to do is create a new static method in the NativeFuncs class and it will be added to the language.
 
-Additionally, Type Inferred Native Functions are defined in [NativeFuncsKnownType.cs](../NativeFuncs/NativeFuncKnownType.cs). These must be prefixed with the types of the parameters, separated by underscores. These functions can assume the types entering them.
+Additionally, Type Inferred Native Functions are defined in [NativeFuncsKnownType.cs](https://github.com/aviboddu/NodeScript/blob/master/NodeScript/NativeFuncs/NativeFuncsKnownType.cs). These must be prefixed with the types of the parameters, separated by underscores. These functions can assume the types entering them.
 
 ## Error Handling
 Compilation errors and runtime errors separated into different handlers. One can pass delegates of the appropriate type in order to handle the errors. All errors halt the program/compilation.
