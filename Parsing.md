@@ -34,7 +34,7 @@ All we have left are the `AND` operator, which is higher precedence than the `OR
 The operation class contains an operation (which, for convenience is a `TokenType` enum) along with a list of 0 or more expressions.
 
 ## The Expression class
-The expression class(es) form an [*Abstract Syntax Tree*](https://en.wikipedia.org/wiki/Abstract_syntax_tree). This means that each expression is either a leaf (variable or literal), or contains one or more sub-expressions. When evaluating expressions, we typically evaluate the children first, and use those values to evaluate the expression itself. In other words, we perform post-order traversal over the tree.
+The expression class(es) form an [*Abstract Syntax Tree*](https://en.wikipedia.org/wiki/Abstract_syntax_tree). This means that each expression is either a leaf (variable or literal), or contains one or more sub-expressions. When evaluating expressions, we typically evaluate the children first, and use those values to evaluate the expression itself. In other words, we perform post-order traversal over the tree. For example, the expression `3*4 + -2` will form the following syntax tree: ![Example AST](./example-ast.png)
 
 ## Parsing
 Now we can finally get to the actual parsing. The operation parsing is relatively simple. All we do is check which command is at the beginning of the line. Depending on the command, we attempt to read the expected number of expressions, finally expecting a semicolon at the end.
