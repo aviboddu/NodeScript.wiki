@@ -25,9 +25,13 @@ There are 4 types of data in NodeScript: strings, integers, booleans and string 
 
 ## Arithmetic and Boolean Operators
 The following arithmetic operators are available: `+`,`-`,`*`,`/`. These are all binary operators which operate on integers. `-` can also act as a unary negation operator.
-The following boolean operators are available: `AND`, `OR`. These are binary operators which operate on booleans. `!` is a unary not operator.
+
+The following boolean operators are available: `AND`, `OR`. These are binary operators which operate on booleans. Not that they do not short-circuit. `!` is a unary not operator.
+
 The following string operators are available: `+`. This is the concatenation operator. `[<idx>]` is the index operator. `[<start>, <end>]` is the slice operator.
+
 The following string[] operators are available: `+`. This is the concatenation operator. `[<idx>]` is the index operator. `[<start>, <end>]` is the slice operator.
+
 The following comparison operators are available: `==`, `!=`, `>`, `>=`, `<`, `<=`.
 
 String values are denoted using double quotes `"<string_content>"`. Integer values are denoted with `(-)<digits>`. Boolean values are denoted using `TRUE` or `FALSE`.
