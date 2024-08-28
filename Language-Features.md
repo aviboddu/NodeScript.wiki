@@ -34,7 +34,7 @@ The following string[] operators are available: `+`. This is the concatenation o
 
 The following comparison operators are available: `==`, `!=`, `>`, `>=`, `<`, `<=`.
 
-String values are denoted using double quotes `"<string_content>"`. Integer values are denoted with `(-)<digits>`. Boolean values are denoted using `TRUE` or `FALSE`.
+String values are denoted using double quotes `"<string_content>"`. Integer values are denoted with `(-)<digits>`. Boolean values are denoted using `true` or `false`.
 
 ## Native Functions
 Several native functions are available for things like string manipulation, data conversion and parsing. All functions are [pure](https://en.wikipedia.org/wiki/Pure_function), meaning they have no side effects. A full list can be found [here](./NativeFunctions.md).
