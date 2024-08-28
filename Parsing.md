@@ -1,7 +1,7 @@
 Our Parser is responsible for converting our Tokens into an array of Operations. Each Operation represents one line of code.
 
 ## General Syntax
-When parsing, it is important to understand the general syntax of our langauge. Each line of code should begin with a command, such as `SET` or `PRINT`. Each command is followed by 0 or more expressions which are separated by commas. Finally, the line ends with a semicolon.
+When parsing, it is important to understand the general syntax of our langauge. Each line of code should begin with a command, such as `SET` or `PRINT`. Each command is followed by 0 or more expressions which are separated by commas.
 
 We have 7 basic types of expressions.
 - Binary Expressions: These are expressions like `a+1`, with one operator and two sub-expressions.
