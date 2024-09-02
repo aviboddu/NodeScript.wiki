@@ -13,9 +13,9 @@ Since our language is relatively simple, lacking user-defined functions or loops
 We maintain a dictionary of all variables and their current types. Any time we encounter a SET expression, we update this dictionary with the new variable and the type of the expression. Without control flow, this is all we have to do. However, we might encounter a program like this:
 ```
 IF length(input) > 1
-SET variable, 0
+    SET variable, 0
 ELSE
-SET variable, "s"
+    SET variable, "s"
 ENDIF
 ```
 
@@ -23,7 +23,7 @@ In this case, our variable might be a different type depending on which branch w
 ```
 SET variable, "s"
 IF length(input) > 1
-SET variable, 0
+    SET variable, 0
 ENDIF
 ```
 In this case we still need to merge appropriately even though there is no ELSE branch.
@@ -36,7 +36,7 @@ Our type validation system will specifically check for cases where is knows the 
 ```
 SET variable, "str"
 IF length(variable) == 3
-SET variable, 3
+    SET variable, 3
 ENDIF
 SET must_be_int, variable * 4
 ```
